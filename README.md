@@ -1,5 +1,27 @@
 # SmartThings Soundbar Extras
 
+> [!IMPORTANT]
+> **I'm no longer maintaining this (December 2026).** Samsung put the SmartThings API behind a
+> paid plan. Without one, the cloud controls simply stop working. And if SmartThings can't load,
+> this integration won't start at all, so you lose the local controls too.
+>
+> I've moved my own HW-Q930D to [LocalThings](https://github.com/mbillow/localthings). It talks
+> to the soundbar over your own network, no Samsung cloud needed, and it does night mode, voice
+> amplifier, bass boost, sound mode and the speaker levels. It also reads the real values from
+> the soundbar, instead of assuming them like this one does.
+>
+> Before you switch:
+>
+> - **You'll probably need a pre-shared key.** It's in the SmartThings app, on the phone that
+>   added the soundbar. The
+>   [LocalThings key guide](https://github.com/mbillow/localthings/blob/main/docs/credential-acquisition.md)
+>   explains how to get it. My iPhone didn't have the key until I removed the soundbar from
+>   SmartThings and added it again.
+> - **LocalThings might not find your soundbar's port.** See
+>   [mbillow/localthings#977](https://github.com/mbillow/localthings/issues/977).
+>
+> Got a paid SmartThings plan? Then v2.4.0 may still work, but I haven't tested that.
+
 **The soundbar controls missing from Home Assistant's SmartThings integration.**
 
 Night mode, voice amplifier and bass boost as native switches, plus sound modes
